@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizer_FILE D:/projectsQtOOP/DigitalRecipeOrganizer/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/DigitalRecipeOrganizer.exe)
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizer_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizer_RUNTIME_DLLS D:/Qt_folder/6.9.0/mingw_64/bin/Qt6Widgets.dll;D:/Qt_folder/6.9.0/mingw_64/bin/Qt6Gui.dll;D:/Qt_folder/6.9.0/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizerTests_FILE D:/projectsQtOOP/DigitalRecipeOrganizer/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/DigitalRecipeOrganizerTests.exe)
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizerTests_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_DigitalRecipeOrganizerTests_RUNTIME_DLLS D:/Qt_folder/6.9.0/mingw_64/bin/Qt6Test.dll;D:/Qt_folder/6.9.0/mingw_64/bin/Qt6Core.dll)

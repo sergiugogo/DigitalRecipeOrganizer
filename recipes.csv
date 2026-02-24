@@ -1,0 +1,27 @@
+Title,MealType,CourseType,Ingredients,Steps
+title,0,0,,steps
+Classic Pancakes,0,1,"Flour|200|g;Milk|300|ml;Eggs|2|pcs;Sugar|1|tbsp;Salt|1|pinch","In a bowl
+Avocado Toast,0,0,"Bread Slices|2|pcs;Avocado|1|pcs;Olive Oil|1|tbsp,"Toast bread slices until golden;Mash avocado with olive oil
+Fruit Parfait,0,2,"Yogurt|200|g;Granola|50|g;Mixed Berries|100|g;Honey|1|tbsp","In a glass
+Quiche Lorraine,1,1,"Pie Crust|1|pcs;Eggs|3|pcs;Cream|150|ml;Bacon|100|g;Gruyère Cheese|100|g;Onion|1|pcs,"Preheat oven to 180°C;Cook bacon and onions until translucent;Whisk eggs and cream
+Bruschetta,1,0,"Baguette Slices|6|pcs;Tomatoes|3|pcs;Basil|5|leaves;Garlic|1|clove;Olive Oil|2|tbsp,"Chop tomatoes
+Berry Smoothie Bowl,1,2,"Frozen Berries|150|g;Banana|1|pcs;Almond Milk|100|ml;Chia Seeds|1|tbsp;Honey|1|tbsp","In blender
+Chicken Caesar Salad,2,0,"Romaine Lettuce|200|g;Chicken Breast|150|g;Parmesan|30|g;Croutons|50|g;Caesar Dressing|2|tbsp,"Grill chicken
+Spaghetti Bolognese,2,1,"Spaghetti|200|g;Ground Beef|150|g;Tomato Sauce|200|ml;Onion|1|pcs;Garlic|2|cloves;Olive Oil|1|tbsp;Basil|1|tsp","Cook spaghetti per package instructions;Sauté onion
+Tiramisu,2,2,"Mascarpone|250|g;Ladyfingers|100|g;Espresso|100|ml;Eggs|2|pcs;Sugar|50|g,"Brew espresso
+Greek Mezze Platter,3,0,"Hummus|100|g;Tzatziki|100|g;Pita Bread|4|pcs;Olives|50|g;Feta Cheese|50|g;Cucumber|1|pcs;Tomatoes|2|pcs","Slice cucumber and tomatoes;Arrange hummus
+Beef Stir-Fry,3,1,"Beef Strips|200|g;Bell Pepper|1|pcs;Onion|1|pcs;Soy Sauce|2|tbsp;Ginger|1|tsp;Garlic|2|cloves;Vegetable Oil|1|tbsp,"Heat oil in wok;Sauté garlic
+Chocolate Lava Cake,3,2,"Dark Chocolate|100|g;Butter|100|g;Eggs|2|pcs;Sugar|50|g;Flour|30|g,"Preheat oven to 200°C;Melt chocolate and butter together;Whisk eggs and sugar until thick;Fold in chocolate mixture
+Avocado Chicken Salad,0,0,"Chicken Breast|150|g;Avocado|1|pcs;Lettuce|100|g;Cherry Tomatoes|50|g;Olive Oil|1|tbsp;Lemon Juice|1|tbsp,"Grill chicken
+Shakshuka,0,1,"Eggs|2|pcs;Tomato Sauce|200|ml;Bell Pepper|1|pcs;Onion|1|pcs;Garlic|2|cloves;Cumin|1|tsp;Paprika|1|tsp;Olive Oil|1|tbsp,"Heat oil in skillet;Sauté onion
+Blueberry Muffins,0,2,"Flour|200|g;Sugar|100|g;Baking Powder|1|tbsp;Salt|1|pinch;Milk|100|ml;Egg|1|pcs;Butter|50|g;Blueberries|100|g","Preheat oven to 180°C;Mix flour
+Quinoa Salad,1,0,"Quinoa|100|g;Cucumber|1|pcs;Tomato|1|pcs;Feta|50|g;Olive Oil|1|tbsp;Lemon Juice|1|tbsp;Mint|5|leaves,"Cook quinoa per package
+Shakshuka Wrap,1,1,"Tortilla|2|pcs;Shakshuka (leftover)|150|g;Feta|30|g;Spinach|50|g","Reheat leftover shakshuka;Warm tortillas;Place spinach on tortilla;Top with shakshuka
+Crepe Suzette,1,2,"Flour|100|g;Milk|200|ml;Eggs|2|pcs;Sugar|2|tbsp;Butter|50|g;Orange Juice|50|ml;Orange Zest|1|tsp;Grand Marnier|20|ml","Whisk flour
+Grilled Cheese,2,0,"Bread Slices|2|pcs;Cheddar|50|g;Butter|1|tbsp","Butter one side of each bread slice;Place cheddar between un‐buttered sides;Grill in skillet until bread is golden and cheese melts;Serve hot"
+Steak Frites,2,1,"Ribeye Steak|200|g;Potatoes|200|g;Olive Oil|2|tbsp;Butter|1|tbsp;Garlic|1|clove;Rosemary|1|sprig","Preheat oven to 200°C;Cut potatoes into fries
+Crème Brûlée,2,2,"Cream|200|ml;Egg Yolks|3|pcs;Sugar|50|g;Vanilla Extract|1|tsp;Sugar (for topping)|2|tbsp","Preheat oven to 150°C;Heat cream with vanilla until warm;Whisk yolks and sugar until pale;Slowly whisk in cream;Pour into ramekins;Bake in water bath 30–35 min until set;Chill
+Charcuterie Board,3,0,"Prosciutto|50|g;Salami|50|g;Cheddar|50|g;Brie|50|g;Crackers|100|g;Grapes|50|g;Olives|50|g","Arrange meats
+Lamb Chops,3,1,"Lamb Chops|2|pcs;Garlic|2|cloves;Rosemary|1|sprig;Olive Oil|1|tbsp,"Preheat grill or skillet;Rub chops with oil
+Molten Chocolate Mug Cake,3,2,"Flour|4|tbsp;Sugar|4|tbsp;Cocoa Powder|2|tbsp;Milk|3|tbsp;Oil|3|tbsp;Chocolate Chips|2|tbsp","In a mug
+Paine,0,0,Faina|1|bucata,Put the egg in the bowl

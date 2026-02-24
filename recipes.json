@@ -1,0 +1,1595 @@
+[
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "All-purpose flour",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Milk",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Egg",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Baking powder",
+                "quantity": 2,
+                "unit": "tsp"
+            },
+            {
+                "name": "Sugar",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.25,
+                "unit": "tsp"
+            },
+            {
+                "name": "Butter (melted)",
+                "quantity": 2,
+                "unit": "tbsp"
+            }
+        ],
+        "mealType": "Brunch",
+        "steps": [
+            "In a bowl, whisk flour, baking powder, sugar, and salt together.",
+            "In another bowl, beat the egg and mix in milk and melted butter.",
+            "Pour wet ingredients into dry ingredients and stir until just combined.",
+            "Heat a lightly oiled griddle over medium heat. Pour 1/4 cup batter per pancake.",
+            "Cook until bubbles form on top, flip, and cook until golden brown."
+        ],
+        "title": "Classic Pancakes"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Eggs",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Milk",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Cheddar cheese (shredded)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Butter",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.25,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.125,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Breakfast",
+        "steps": [
+            "Crack eggs into a bowl, add milk, salt, and pepper. Whisk until frothy.",
+            "Heat butter in a nonstick pan over medium heat.",
+            "Pour egg mixture into pan and let cook undisturbed for 30 seconds.",
+            "Sprinkle shredded cheese over one side of omelette.",
+            "When edges begin to set, fold the omelette in half and cook another minute.",
+            "Slide onto a plate and serve hot."
+        ],
+        "title": "Cheese Omelette"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Romaine lettuce",
+                "quantity": 1,
+                "unit": "head"
+            },
+            {
+                "name": "Parmesan cheese (shaved)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Croutons",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Anchovy fillets",
+                "quantity": 4,
+                "unit": "pcs"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 1,
+                "unit": "clove"
+            },
+            {
+                "name": "Egg yolk",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Lemon juice",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Dijon mustard",
+                "quantity": 1,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Lunch",
+        "steps": [
+            "Wash and chop romaine lettuce; place in a large salad bowl.",
+            "In a small bowl, mash anchovies and garlic into a paste.",
+            "Whisk in egg yolk, lemon juice, Dijon mustard, and gradually whisk in olive oil until dressing is emulsified.",
+            "Toss lettuce with dressing, then add croutons and shaved Parmesan.",
+            "Serve immediately."
+        ],
+        "title": "Caesar Salad"
+    },
+    {
+        "courseType": "Starter",
+        "ingredients": [
+            {
+                "name": "Spaghetti",
+                "quantity": 12,
+                "unit": "oz"
+            },
+            {
+                "name": "Ground beef",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Onion (chopped)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Carrot (finely diced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Celery stalk (finely diced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Tomato paste",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Crushed tomatoes",
+                "quantity": 28,
+                "unit": "oz"
+            },
+            {
+                "name": "Red wine",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Dried oregano",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Bay leaf",
+                "quantity": 1,
+                "unit": "pc"
+            }
+        ],
+        "mealType": "Lunch",
+        "steps": [
+            "Heat olive oil in a large pot over medium heat. Add onion, carrot, celery; cook until softened.",
+            "Add minced garlic and cook 1 minute longer.",
+            "Increase heat, add ground beef, break up with a spoon, and brown completely.",
+            "Stir in tomato paste and cook 2 minutes.",
+            "Pour in red wine; simmer until wine has reduced by half.",
+            "Add crushed tomatoes, oregano, bay leaf, salt, and pepper. Reduce heat to low, cover partially, and simmer 45 minutes, stirring occasionally.",
+            "Meanwhile, cook spaghetti according to package instructions until al dente. Drain and set aside.",
+            "Remove bay leaf from sauce. Serve Bolognese sauce over spaghetti, garnish with grated Parmesan."
+        ],
+        "title": "Spaghetti Bolognese"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Bread slices",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Cheddar cheese (sliced)",
+                "quantity": 2,
+                "unit": "slices"
+            },
+            {
+                "name": "Butter",
+                "quantity": 1,
+                "unit": "tbsp"
+            }
+        ],
+        "mealType": "Breakfast",
+        "steps": [
+            "Butter one side of each bread slice.",
+            "Heat a skillet over medium heat. Place one slice, butter‐side down, onto skillet.",
+            "Top with cheese slices, then place second bread slice on top, butter‐side up.",
+            "Cook until golden brown on one side, then flip and cook until cheese is melted and other side is golden.",
+            "Remove from skillet, slice diagonally, and serve hot."
+        ],
+        "title": "Grilled Cheese Sandwich"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Chicken breast (sliced)",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Broccoli florets",
+                "quantity": 2,
+                "unit": "cups"
+            },
+            {
+                "name": "Bell pepper (sliced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Carrot (sliced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Onion (sliced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Soy sauce",
+                "quantity": 3,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Oyster sauce",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Sesame oil",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Cornstarch",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Water",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Vegetable oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a bowl, toss sliced chicken with 1 tbsp soy sauce and cornstarch. Set aside.",
+            "Heat 1 tbsp vegetable oil in a wok or large skillet over high heat. Add chicken and stir‐fry until cooked through; remove and set aside.",
+            "Add remaining vegetable oil. Stir‐fry garlic, onion, carrot, broccoli, and bell pepper until just tender‐crisp.",
+            "Return chicken to wok. Stir in remaining soy sauce, oyster sauce, sesame oil, and water. Toss to coat everything evenly.",
+            "Cook 1–2 minutes more until sauce thickens slightly. Serve over steamed rice."
+        ],
+        "title": "Chicken Stir‐Fry"
+    },
+    {
+        "courseType": "Starter",
+        "ingredients": [
+            {
+                "name": "Tomatoes (chopped)",
+                "quantity": 6,
+                "unit": "pcs"
+            },
+            {
+                "name": "Onion (chopped)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Vegetable broth",
+                "quantity": 4,
+                "unit": "cups"
+            },
+            {
+                "name": "Heavy cream",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Fresh basil leaves (chopped)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Heat olive oil in a pot over medium heat. Add onion and garlic; sauté until translucent.",
+            "Add chopped tomatoes and cook 5 minutes, stirring occasionally.",
+            "Pour in vegetable broth; bring to a boil. Reduce heat and simmer 15 minutes.",
+            "Use an immersion blender (or transfer to a blender) and puree until smooth.",
+            "Return to pot, stir in heavy cream and chopped basil. Season with salt and pepper. Simmer 5 minutes more.",
+            "Ladle into bowls, garnish with extra basil leaves, and serve warm."
+        ],
+        "title": "Tomato Basil Soup"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Ground beef",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Taco seasoning",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Water",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Taco shells",
+                "quantity": 8,
+                "unit": "pcs"
+            },
+            {
+                "name": "Lettuce (shredded)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Tomato (diced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Cheddar cheese (shredded)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Sour cream",
+                "quantity": 0.5,
+                "unit": "cup"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a skillet over medium heat, cook ground beef until browned; drain excess fat.",
+            "Stir in taco seasoning and water. Simmer 5 minutes, stirring occasionally.",
+            "Warm taco shells according to package instructions.",
+            "Fill each shell with seasoned beef, then top with lettuce, tomato, cheese, and sour cream.",
+            "Serve immediately."
+        ],
+        "title": "Beef Tacos"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Black beans (rinsed, drained)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Oatmeal (ground to flour)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Onion (finely chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Bell pepper (finely chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Egg",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Cumin powder",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Paprika",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.25,
+                "unit": "tsp"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a bowl, mash black beans until almost smooth.",
+            "Add chopped onion, bell pepper, garlic, cumin, paprika, salt, pepper, and egg. Mix well.",
+            "Stir in ground oatmeal until mixture holds together (add a bit more if too wet).",
+            "Form mixture into two patties.",
+            "Heat olive oil in a skillet over medium heat. Cook patties 4–5 minutes per side until firm and lightly browned.",
+            "Serve on burger buns with lettuce, tomato, and your favorite condiments."
+        ],
+        "title": "Veggie Burger"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Banana",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Strawberries",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Orange juice",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Greek yogurt",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Honey",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Ice cubes",
+                "quantity": 4,
+                "unit": "pcs"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Place banana, strawberries, orange juice, yogurt, honey, and ice in a blender.",
+            "Blend until smooth and creamy.",
+            "Pour into glasses and serve immediately."
+        ],
+        "title": "Fruit Smoothie"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Ripe bananas (mashed)",
+                "quantity": 3,
+                "unit": "pcs"
+            },
+            {
+                "name": "All-purpose flour",
+                "quantity": 2,
+                "unit": "cups"
+            },
+            {
+                "name": "Sugar",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Egg",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Butter (melted)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Baking soda",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Vanilla extract",
+                "quantity": 1,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Preheat oven to 350°F (175°C). Grease a 9×5 inch loaf pan.",
+            "In a bowl, mix mashed bananas, melted butter, vanilla, sugar, and egg until smooth.",
+            "Sprinkle baking soda and salt over banana mixture. Stir in flour until just combined.",
+            "Pour batter into prepared loaf pan.",
+            "Bake 60–65 minutes, or until a toothpick inserted in center comes out clean.",
+            "Cool in pan 10 minutes, then transfer to a wire rack to cool completely before slicing."
+        ],
+        "title": "Banana Bread"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "All-purpose flour",
+                "quantity": 2.25,
+                "unit": "cups"
+            },
+            {
+                "name": "Baking soda",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Butter (softened)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Sugar",
+                "quantity": 0.75,
+                "unit": "cup"
+            },
+            {
+                "name": "Brown sugar",
+                "quantity": 0.75,
+                "unit": "cup"
+            },
+            {
+                "name": "Vanilla extract",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Eggs",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Chocolate chips",
+                "quantity": 2,
+                "unit": "cups"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Preheat oven to 375°F (190°C). Line baking sheets with parchment paper.",
+            "In a bowl, whisk flour, baking soda, and salt. Set aside.",
+            "In another bowl, beat softened butter with sugar and brown sugar until creamy. Add vanilla and eggs; beat until well combined.",
+            "Gradually mix in dry ingredients until just combined.",
+            "Fold in chocolate chips.",
+            "Drop rounded tablespoons of dough onto prepared sheets, spacing 2 inches apart.",
+            "Bake 8–10 minutes or until edges are lightly golden. Cool on baking sheets 2 minutes, then move to wire racks to cool completely."
+        ],
+        "title": "Chocolate Chip Cookies"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Cucumber (sliced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Tomatoes (wedged)",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Red onion (thinly sliced)",
+                "quantity": 0.5,
+                "unit": "pc"
+            },
+            {
+                "name": "Kalamata olives",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Feta cheese (crumbled)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 3,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Red wine vinegar",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Dried oregano",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.25,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a large bowl, combine cucumber, tomatoes, red onion, and olives.",
+            "Whisk together olive oil, red wine vinegar, oregano, salt, and pepper to make dressing.",
+            "Pour dressing over salad, toss gently, and sprinkle feta cheese on top.",
+            "Serve chilled or at room temperature."
+        ],
+        "title": "Greek Salad"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Bread slices",
+                "quantity": 4,
+                "unit": "pcs"
+            },
+            {
+                "name": "Eggs",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Milk",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Cinnamon",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Vanilla extract",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Butter",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Maple syrup",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.25,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a shallow bowl, whisk eggs, milk, cinnamon, vanilla, and salt until well blended.",
+            "Heat a skillet over medium heat and melt 1 tbsp butter.",
+            "Dip each bread slice in the egg mixture, coating both sides, and place on skillet.",
+            "Cook until golden brown on one side, flip, and cook until golden on other side. Repeat with remaining slices, adding more butter as needed.",
+            "Serve warm with maple syrup drizzled on top."
+        ],
+        "title": "French Toast"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Beef chuck (cubed)",
+                "quantity": 2,
+                "unit": "lbs"
+            },
+            {
+                "name": "Carrots (sliced)",
+                "quantity": 3,
+                "unit": "pcs"
+            },
+            {
+                "name": "Potatoes (cubed)",
+                "quantity": 3,
+                "unit": "pcs"
+            },
+            {
+                "name": "Onion (chopped)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Celery stalks (sliced)",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Beef broth",
+                "quantity": 4,
+                "unit": "cups"
+            },
+            {
+                "name": "Tomato paste",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Red wine",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Flour",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Bay leaf",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Thyme (dried)",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Pat beef dry and season with salt and pepper. Toss with flour until lightly coated.",
+            "Heat olive oil in a large pot over medium-high heat. Brown beef in batches; remove and set aside.",
+            "In the same pot, add a bit more oil if needed and sauté onion, garlic, carrots, and celery until softened (about 5 minutes).",
+            "Stir in tomato paste and cook 2 minutes. Pour in red wine, scraping up browned bits from bottom.",
+            "Return beef to pot. Add beef broth, potatoes, bay leaf, thyme, salt, and pepper.",
+            "Bring to a boil, then reduce heat to low and simmer, covered, for 1.5–2 hours, until beef is tender and flavors meld.",
+            "Remove bay leaf. Adjust seasoning as needed and serve hot."
+        ],
+        "title": "Beef Stew"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Quinoa (uncooked)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Water",
+                "quantity": 2,
+                "unit": "cups"
+            },
+            {
+                "name": "Cherry tomatoes (halved)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Cucumber (diced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Red bell pepper (diced)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Red onion (finely chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Feta cheese (crumbled)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Fresh parsley (chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 3,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Lemon juice",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Rinse quinoa under cold water. In a pot, combine quinoa and water; bring to a boil.",
+            "Reduce heat, cover, and simmer 15 minutes or until water is absorbed. Fluff with a fork and let cool.",
+            "In a large bowl, combine cooled quinoa, cherry tomatoes, cucumber, bell pepper, onion, parsley, and feta.",
+            "Whisk together olive oil, lemon juice, salt, and pepper in a small bowl.",
+            "Pour dressing over salad, toss gently, and serve chilled or at room temperature."
+        ],
+        "title": "Quinoa Salad"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Rice noodles",
+                "quantity": 8,
+                "unit": "oz"
+            },
+            {
+                "name": "Shrimp (peeled, deveined)",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Eggs",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Bean sprouts",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Scallions (chopped)",
+                "quantity": 3,
+                "unit": "pcs"
+            },
+            {
+                "name": "Peanuts (crushed)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 2,
+                "unit": "cloves"
+            },
+            {
+                "name": "Tamarind paste",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Fish sauce",
+                "quantity": 3,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Brown sugar",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Lime (cut into wedges)",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Vegetable oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Soak rice noodles in warm water for 20 minutes or until pliable. Drain and set aside.",
+            "In a small bowl, whisk tamarind paste, fish sauce, and brown sugar. Set aside.",
+            "Heat 1 tbsp oil in a wok over medium-high heat. Add shrimp and cook until pink; remove and set aside.",
+            "Add remaining oil, then sauté garlic until fragrant. Push to the side, crack in eggs, and scramble briefly.",
+            "Add drained noodles and toss. Pour sauce over noodles and stir to coat evenly.",
+            "Return shrimp to wok, add bean sprouts and scallions; toss everything together for 1–2 minutes.",
+            "Serve immediately, garnished with crushed peanuts and lime wedges."
+        ],
+        "title": "Pad Thai"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Sushi rice",
+                "quantity": 2,
+                "unit": "cups"
+            },
+            {
+                "name": "Water",
+                "quantity": 2.5,
+                "unit": "cups"
+            },
+            {
+                "name": "Rice vinegar",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Sugar",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Nori sheets",
+                "quantity": 4,
+                "unit": "pcs"
+            },
+            {
+                "name": "Cucumber (julienned)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Avocado (sliced)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Imitation crab sticks",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Soy sauce",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Pickled ginger",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Wasabi",
+                "quantity": 1,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Rinse sushi rice until water runs clear. Combine rice and water in a rice cooker; cook according to manufacturer’s instructions.",
+            "In a small saucepan, gently heat rice vinegar, sugar, and salt until dissolved. Let cool.",
+            "Transfer cooked rice to a large bowl, drizzle vinegar mixture over rice, and gently fold to combine. Let rice cool to room temperature.",
+            "Place a bamboo sushi mat on a clean surface. Set one nori sheet on mat, shiny side down.",
+            "Wet your fingers and spread a thin, even layer of rice over nori, leaving a 1-inch border at the top edge.",
+            "Arrange cucumber, avocado, and crabsticks in a line across the rice near the bottom edge.",
+            "Lift the mat’s bottom edge and carefully roll the sushi away from you, pressing gently but firmly as you go. Seal the top edge of nori with a little water.",
+            "Using a sharp knife (moistened with water), slice the roll into 6–8 even pieces.",
+            "Repeat with remaining nori sheets and fillings. Serve with soy sauce, pickled ginger, and wasabi."
+        ],
+        "title": "Sushi Rolls"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Ground beef",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Breadcrumbs",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Milk",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Egg",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Onion (chopped)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Ketchup",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Worcestershire sauce",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Parsley (chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Preheat oven to 350°F (175°C). Lightly grease a loaf pan or line with parchment.",
+            "In a large bowl, combine breadcrumbs and milk; let soak for 5 minutes.",
+            "Add ground beef, egg, chopped onion, ketchup, Worcestershire sauce, parsley, salt, and pepper to breadcrumb mixture. Mix until just combined.",
+            "Transfer mixture into prepared loaf pan, pressing down gently to form a loaf shape.",
+            "Spread a thin layer of ketchup over the top.",
+            "Bake 55–60 minutes, or until internal temperature reaches 160°F (71°C).",
+            "Remove from oven and let rest 10 minutes before slicing and serving."
+        ],
+        "title": "Meatloaf"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Dark chocolate (chopped)",
+                "quantity": 6,
+                "unit": "oz"
+            },
+            {
+                "name": "Butter",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Eggs (separated)",
+                "quantity": 3,
+                "unit": "pcs"
+            },
+            {
+                "name": "Sugar",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Heavy cream",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Vanilla extract",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.25,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Melt chopped chocolate and butter together in a heatproof bowl set over simmering water, stirring until smooth. Remove from heat and let cool slightly.",
+            "Separate eggs into whites and yolks.",
+            "Whisk egg yolks into the melted chocolate mixture, then stir in vanilla and salt.",
+            "In a separate bowl, beat heavy cream until soft peaks form. Gently fold whipped cream into chocolate mixture until no streaks remain.",
+            "In a clean bowl, beat egg whites until foamy. Gradually add sugar and continue beating until stiff peaks form.",
+            "Carefully fold egg whites into the chocolate/cream mixture in three additions—do not overmix.",
+            "Divide mousse among serving cups. Refrigerate at least 2 hours (or overnight) to set.",
+            "Garnish with whipped cream or chocolate shavings before serving."
+        ],
+        "title": "Chocolate Mousse"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Yellow onions (thinly sliced)",
+                "quantity": 4,
+                "unit": "pcs"
+            },
+            {
+                "name": "Butter",
+                "quantity": 3,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Beef broth",
+                "quantity": 6,
+                "unit": "cups"
+            },
+            {
+                "name": "Dry white wine",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Thyme (sprigs)",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Bay leaf",
+                "quantity": 1,
+                "unit": "pc"
+            },
+            {
+                "name": "Baguette slices",
+                "quantity": 4,
+                "unit": "pcs"
+            },
+            {
+                "name": "Gruyère cheese (grated)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a large pot over medium heat, melt butter and olive oil. Add sliced onions and cook, stirring occasionally, until caramelized and deep golden brown (about 30–40 minutes).",
+            "Add white wine to pot; scrape up brown bits from bottom. Let simmer until wine is mostly evaporated.",
+            "Pour in beef broth, add thyme sprigs and bay leaf. Season with salt and pepper. Bring to a simmer and cook 20 minutes.",
+            "While soup simmers, preheat broiler. Place baguette slices on a baking sheet and toast until lightly browned.",
+            "Ladle hot soup into ovenproof bowls. Place a toasted baguette slice on top of each bowl, then sprinkle generously with grated Gruyère.",
+            "Place bowls under broiler until cheese is melted and bubbling (2–3 minutes). Remove thyme sprigs and bay leaf, and serve immediately (be careful—bowls will be hot!)."
+        ],
+        "title": "French Onion Soup"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Tomatoes (sliced)",
+                "quantity": 2,
+                "unit": "pcs"
+            },
+            {
+                "name": "Fresh mozzarella (sliced)",
+                "quantity": 0.5,
+                "unit": "lb"
+            },
+            {
+                "name": "Fresh basil leaves",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Balsamic vinegar",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.25,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Arrange alternating slices of tomato and mozzarella on a serving platter.",
+            "Tuck fresh basil leaves between slices.",
+            "Drizzle with olive oil and balsamic vinegar.",
+            "Sprinkle salt and black pepper over the top.",
+            "Serve immediately (room temperature is best)."
+        ],
+        "title": "Caprese Salad"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Cooked chicken breast (sliced)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Romaine lettuce (chopped)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Parmesan cheese (shredded)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Caesar dressing",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Flour tortillas",
+                "quantity": 2,
+                "unit": "pcs"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "In a bowl, toss sliced chicken, chopped romaine, shredded Parmesan, and Caesar dressing until well coated.",
+            "Lay a tortilla flat and place half of the mixture in the center.",
+            "Fold in the sides, then roll up tightly from the bottom. Repeat with second tortilla.",
+            "Slice each wrap in half on a diagonal and serve cold or at room temperature."
+        ],
+        "title": "Chicken Caesar Wrap"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Shrimp (peeled, deveined)",
+                "quantity": 1,
+                "unit": "lb"
+            },
+            {
+                "name": "Butter",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Garlic (minced)",
+                "quantity": 4,
+                "unit": "cloves"
+            },
+            {
+                "name": "White wine",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Lemon juice",
+                "quantity": 2,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Red pepper flakes",
+                "quantity": 0.25,
+                "unit": "tsp"
+            },
+            {
+                "name": "Parsley (chopped)",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            },
+            {
+                "name": "Linguine (cooked)",
+                "quantity": 8,
+                "unit": "oz"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Cook linguine according to package directions. Reserve 1/4 cup pasta water, then drain and set aside.",
+            "In a large skillet over medium heat, melt butter and olive oil. Add garlic and red pepper flakes; sauté until fragrant (1–2 minutes).",
+            "Add shrimp, season with salt and pepper, and cook 2–3 minutes per side until pink. Remove shrimp and set aside.",
+            "Pour white wine and lemon juice into skillet; simmer for 2 minutes, scraping up browned bits.",
+            "Return shrimp to skillet along with cooked linguine and reserved pasta water. Toss everything together until well coated and heated through.",
+            "Stir in chopped parsley. Serve immediately with optional lemon wedges."
+        ],
+        "title": "Shrimp Scampi"
+    },
+    {
+        "courseType": "Dessert",
+        "ingredients": [
+            {
+                "name": "Eggs",
+                "quantity": 6,
+                "unit": "pcs"
+            },
+            {
+                "name": "Milk",
+                "quantity": 0.25,
+                "unit": "cup"
+            },
+            {
+                "name": "Bell pepper (diced)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Spinach (chopped)",
+                "quantity": 1,
+                "unit": "cup"
+            },
+            {
+                "name": "Onion (chopped)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Cherry tomatoes (halved)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Cheddar cheese (shredded)",
+                "quantity": 0.5,
+                "unit": "cup"
+            },
+            {
+                "name": "Olive oil",
+                "quantity": 1,
+                "unit": "tbsp"
+            },
+            {
+                "name": "Salt",
+                "quantity": 1,
+                "unit": "tsp"
+            },
+            {
+                "name": "Black pepper",
+                "quantity": 0.5,
+                "unit": "tsp"
+            }
+        ],
+        "mealType": "Dinner",
+        "steps": [
+            "Preheat oven to 375°F (190°C).",
+            "In a bowl, whisk eggs, milk, salt, and pepper. Set aside.",
+            "Heat olive oil in an ovenproof skillet over medium heat. Add onion and bell pepper; sauté until softened.",
+            "Add chopped spinach and cherry tomatoes; cook 1–2 minutes until spinach wilts.",
+            "Pour egg mixture over vegetables. Cook on stovetop 2–3 minutes until edges begin to set.",
+            "Sprinkle shredded cheese on top. Transfer skillet to oven and bake 10–12 minutes until frittata is puffed and fully set.",
+            "Let cool 5 minutes, slice into wedges, and serve warm."
+        ],
+        "title": "Veggie Frittata"
+    },
+    {
+        "courseType": "Starter",
+        "ingredients": [
+            {
+                "name": "Oua",
+                "quantity": 5,
+                "unit": "buc"
+            }
+        ],
+        "mealType": "Breakfast",
+        "steps": [
+        ],
+        "title": "Paine"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Mozzarela",
+                "quantity": 100,
+                "unit": "g"
+            },
+            {
+                "name": "Salami",
+                "quantity": 200,
+                "unit": "g"
+            }
+        ],
+        "mealType": "Brunch",
+        "steps": [
+        ],
+        "title": "Pizza"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Vita",
+                "quantity": 250,
+                "unit": "g"
+            }
+        ],
+        "mealType": "Lunch",
+        "steps": [
+        ],
+        "title": "Friptura"
+    },
+    {
+        "courseType": "Main",
+        "ingredients": [
+            {
+                "name": "Potatos",
+                "quantity": 50,
+                "unit": "kg"
+            }
+        ],
+        "mealType": "Lunch",
+        "steps": [
+        ],
+        "title": "Piure"
+    }
+]
